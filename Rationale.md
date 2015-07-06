@@ -1,5 +1,5 @@
 
-# Relation: The Missing Container
+# Relation: The Container for Your Less-Than-Big Data
 
 ## Abstract
 
@@ -170,11 +170,15 @@ a two-column table:
 
 A forward search can performed as follows:
 
- ```df['range']==887267]['domain']```
+```
+df['range']==887267]['domain']
+```
  
 And a reverse search as:
 
-```df[df['domain']=='YR']['range']```
+```
+df[df['domain']=='YR']['range']
+```
 
 Each of these searches can be accelerated by indexing.
 
