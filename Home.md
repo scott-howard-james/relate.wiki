@@ -8,4 +8,4 @@ It's also an extremely useful little container, much like a Python dictionary bu
 For more information, see:
 
 - Our Python notebook [tutorial](https://github.com/scott-howard-james/relate/tree/master/ipynb) in this repository
-- A [longer presentation](https://github.com/scott-howard-james/relate/wiki/Rationale) from SciPy 2015
+- A [longer exposition](https://github.com/scott-howard-james/relate/wiki/Rationale) in SciPy 2015 Proceedings
