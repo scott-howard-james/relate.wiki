@@ -3,7 +3,7 @@
 
 ## Abstract
 
-The humble mathematical *relation*[^relate-wiki], a fundamental (if implicit) component in computational algorithms, is conspicuously absent in most standard container collections, including Python's.  In this paper, we present the basics of a relation container, and why you might use it instead of other methods.  The concept is simple to implement and easy to use.  We will walk through with code examples using our implementation of a relation (<https://pypi.python.org/pypi/relate>)
+The humble mathematical [relation](<http://www.purplemath.com/modules/fcns.htm>), a fundamental (if implicit) component in computational algorithms, is conspicuously absent in most standard container collections, including Python's.  In this paper, we present the basics of a relation container, and why you might use it instead of other methods.  The concept is simple to implement and easy to use.  We will walk through with code examples using our implementation of a [relation](<https://pypi.python.org/pypi/relate>)
 
 ## Background: It's the Little Things
 
@@ -200,7 +200,7 @@ G.neighbors(887267)
 We collect timings using the Python's ```timeit``` function:
 
 | Method |  Forward (ms) | Reverse (ms) |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | Pandas | 7.34e2 |  7.94e1 |
 | Pandas (indexed) | 1.97e2 | 7.81e-2 |
 | Graph  |  9.47e0 | 6.84e-4 |
@@ -290,6 +290,4 @@ One of the best things about the relation data container is its ease of implemen
 
 ## References
 
-[^relate-wiki]: <http://www.purplemath.com/modules/fcns.htm>
-
-[^bidict]: For 1:1 mapping, however we also recommend the excellent bidict package <https://bidict.readthedocs.org/en/master/intro.html#intro>
+[^bidict]: For 1:1 mapping, however we also recommend the excellent [bidict]( <https://bidict.readthedocs.org/en/master/intro.html#intro>) package
